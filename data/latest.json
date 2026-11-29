@@ -1,10 +1,147 @@
 {
-  "generatedAt": "2026-11-28T08:40:54.847Z",
+  "generatedAt": "2026-11-29T08:17:49.024Z",
   "keyword": "E-commerce, Digital Marketing",
   "failures": [
     "Indeed",
-    "104",
-    "LinkedIn"
+    "104"
   ],
-  "jobs": []
+  "jobs": [
+    {
+      "source": "LinkedIn",
+      "title": "B2B Content Marketing",
+      "company": "Mesh Digital Strategy 邁勢數位策略 | SMB Growth Strategy, B2B Marketing, Digital Transformation",
+      "location": "Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/b2b-content-marketing-at-mesh-digital-strategy-%E9%82%81%E5%8B%A2%E6%95%B8%E4%BD%8D%E7%AD%96%E7%95%A5-smb-growth-strategy-b2b-marketing-digital-transformation-4495366320",
+      "date": "",
+      "matchedKeywords": [
+        "content",
+        "marketing",
+        "strategy",
+        "growth",
+        "digital"
+      ],
+      "score": 17
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Marketing Digital Product Owner - Associate",
+      "company": "JPMorganChase",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/marketing-digital-product-owner-associate-at-jpmorganchase-4404366761",
+      "date": "",
+      "matchedKeywords": [
+        "marketing",
+        "product",
+        "digital"
+      ],
+      "score": 10
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Assistant Manager, Product Management (CHC&OTC)",
+      "company": "DKSH",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/assistant-manager-product-management-chc-otc-at-dksh-4477395603",
+      "date": "",
+      "matchedKeywords": [
+        "management",
+        "product"
+      ],
+      "score": 7
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Technical Product Marketing Manager (TV SoC Software Platform)",
+      "company": "MediaTek",
+      "location": "Hsinchu, Taiwan, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/technical-product-marketing-manager-tv-soc-software-platform-at-mediatek-4405143831",
+      "date": "",
+      "matchedKeywords": [
+        "marketing",
+        "product"
+      ],
+      "score": 7
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Product Planning & Marketing Manager",
+      "company": "MediaTek",
+      "location": "Hsinchu, Taiwan, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/product-planning-marketing-manager-at-mediatek-4405147622",
+      "date": "",
+      "matchedKeywords": [
+        "marketing",
+        "product"
+      ],
+      "score": 7
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Lifecycle Marketing Manager",
+      "company": "ThreeTrader",
+      "location": "Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/lifecycle-marketing-manager-at-threetrader-4495349988",
+      "date": "",
+      "matchedKeywords": [
+        "marketing"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Mobile Gaming & GPU Technology Marketing",
+      "company": "MediaTek",
+      "location": "Hsinchu, Taiwan, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/mobile-gaming-gpu-technology-marketing-at-mediatek-4405140909",
+      "date": "",
+      "matchedKeywords": [
+        "marketing"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Taiwan Online Language School Franchise Partnership",
+      "company": "Lingua Learn Franchise Group",
+      "location": "Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/taiwan-online-language-school-franchise-partnership-at-lingua-learn-franchise-group-4496059853",
+      "date": "",
+      "matchedKeywords": [
+        "taiwan"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "SVP, Team Lead of Marketing and Client Experience",
+      "company": "HSBC",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/svp-team-lead-of-marketing-and-client-experience-at-hsbc-4488413442",
+      "date": "",
+      "matchedKeywords": [
+        "marketing"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Assistant Wholesale Manager",
+      "company": "Samsonite",
+      "location": "Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/assistant-wholesale-manager-at-samsonite-4477766169",
+      "date": "",
+      "matchedKeywords": [],
+      "score": 0
+    }
+  ]
 }
