@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T08:17:49.024Z",
+  "generatedAt": "2026-11-30T09:26:54.764Z",
   "keyword": "E-commerce, Digital Marketing",
   "failures": [
     "Indeed",
@@ -8,85 +8,53 @@
   "jobs": [
     {
       "source": "LinkedIn",
-      "title": "B2B Content Marketing",
-      "company": "Mesh Digital Strategy 邁勢數位策略 | SMB Growth Strategy, B2B Marketing, Digital Transformation",
-      "location": "Taiwan",
+      "title": "Growth Marketing Manager",
+      "company": "AIFIAN",
+      "location": "Neihu District, Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/b2b-content-marketing-at-mesh-digital-strategy-%E9%82%81%E5%8B%A2%E6%95%B8%E4%BD%8D%E7%AD%96%E7%95%A5-smb-growth-strategy-b2b-marketing-digital-transformation-4495366320",
+      "url": "https://tw.linkedin.com/jobs/view/growth-marketing-manager-at-aifian-4496089966",
       "date": "",
       "matchedKeywords": [
-        "content",
         "marketing",
-        "strategy",
-        "growth",
+        "growth"
+      ],
+      "score": 7
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Digital Marketing Manager",
+      "company": "AIFIAN",
+      "location": "Neihu District, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/digital-marketing-manager-at-aifian-4496096865",
+      "date": "",
+      "matchedKeywords": [
+        "marketing",
         "digital"
       ],
-      "score": 17
+      "score": 7
     },
     {
       "source": "LinkedIn",
-      "title": "Marketing Digital Product Owner - Associate",
-      "company": "JPMorganChase",
+      "title": "Brand Manager, Taiwan",
+      "company": "SharkNinja APAC",
       "location": "Taipei, Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/marketing-digital-product-owner-associate-at-jpmorganchase-4404366761",
+      "url": "https://tw.linkedin.com/jobs/view/brand-manager-taiwan-at-sharkninja-apac-4423170997",
       "date": "",
       "matchedKeywords": [
-        "marketing",
-        "product",
-        "digital"
+        "taiwan",
+        "brand"
       ],
-      "score": 10
+      "score": 7
     },
     {
       "source": "LinkedIn",
-      "title": "Assistant Manager, Product Management (CHC&OTC)",
-      "company": "DKSH",
+      "title": "Integrated Marketing Assistant Manager (Google)",
+      "company": "TutorABC",
       "location": "Taipei, Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/assistant-manager-product-management-chc-otc-at-dksh-4477395603",
-      "date": "",
-      "matchedKeywords": [
-        "management",
-        "product"
-      ],
-      "score": 7
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Technical Product Marketing Manager (TV SoC Software Platform)",
-      "company": "MediaTek",
-      "location": "Hsinchu, Taiwan, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/technical-product-marketing-manager-tv-soc-software-platform-at-mediatek-4405143831",
-      "date": "",
-      "matchedKeywords": [
-        "marketing",
-        "product"
-      ],
-      "score": 7
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Product Planning & Marketing Manager",
-      "company": "MediaTek",
-      "location": "Hsinchu, Taiwan, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/product-planning-marketing-manager-at-mediatek-4405147622",
-      "date": "",
-      "matchedKeywords": [
-        "marketing",
-        "product"
-      ],
-      "score": 7
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Lifecycle Marketing Manager",
-      "company": "ThreeTrader",
-      "location": "Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/lifecycle-marketing-manager-at-threetrader-4495349988",
+      "url": "https://tw.linkedin.com/jobs/view/integrated-marketing-assistant-manager-google-at-tutorabc-4494295751",
       "date": "",
       "matchedKeywords": [
         "marketing"
@@ -95,24 +63,11 @@
     },
     {
       "source": "LinkedIn",
-      "title": "Mobile Gaming & GPU Technology Marketing",
-      "company": "MediaTek",
-      "location": "Hsinchu, Taiwan, Taiwan",
+      "title": "Account Manager, Advertising Solution - Taiwan",
+      "company": "Appier",
+      "location": "Taipei, Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/mobile-gaming-gpu-technology-marketing-at-mediatek-4405140909",
-      "date": "",
-      "matchedKeywords": [
-        "marketing"
-      ],
-      "score": 3
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Taiwan Online Language School Franchise Partnership",
-      "company": "Lingua Learn Franchise Group",
-      "location": "Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/taiwan-online-language-school-franchise-partnership-at-lingua-learn-franchise-group-4496059853",
+      "url": "https://tw.linkedin.com/jobs/view/account-manager-advertising-solution-taiwan-at-appier-4360790817",
       "date": "",
       "matchedKeywords": [
         "taiwan"
@@ -121,11 +76,11 @@
     },
     {
       "source": "LinkedIn",
-      "title": "SVP, Team Lead of Marketing and Client Experience",
-      "company": "HSBC",
-      "location": "Taipei, Taipei City, Taiwan",
+      "title": "Marketing Manager",
+      "company": "Samsonite",
+      "location": "Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/svp-team-lead-of-marketing-and-client-experience-at-hsbc-4488413442",
+      "url": "https://tw.linkedin.com/jobs/view/marketing-manager-at-samsonite-4477751759",
       "date": "",
       "matchedKeywords": [
         "marketing"
@@ -134,11 +89,48 @@
     },
     {
       "source": "LinkedIn",
-      "title": "Assistant Wholesale Manager",
-      "company": "Samsonite",
+      "title": "Assistant Brand Manager, Adult Nutrition",
+      "company": "Nestlé",
       "location": "Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/assistant-wholesale-manager-at-samsonite-4477766169",
+      "url": "https://tw.linkedin.com/jobs/view/assistant-brand-manager-adult-nutrition-at-nestl%C3%A9-4495906734",
+      "date": "",
+      "matchedKeywords": [
+        "brand"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "(Junior-Mid) Business Operations Specialist - Process Automation",
+      "company": "inline",
+      "location": "Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/junior-mid-business-operations-specialist-process-automation-at-inline-4490272298",
+      "date": "",
+      "matchedKeywords": [
+        "operations"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Key Account Manager (Online Affiliates)",
+      "company": "ShopBack",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/key-account-manager-online-affiliates-at-shopback-4432790263",
+      "date": "",
+      "matchedKeywords": [],
+      "score": 0
+    },
+    {
+      "source": "LinkedIn",
+      "title": "【Vesta Association】 數位行銷實習生",
+      "company": "Tomofun | Furbo Pet Camera",
+      "location": "Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/%E3%80%90vesta-association%E3%80%91-%E6%95%B8%E4%BD%8D%E8%A1%8C%E9%8A%B7%E5%AF%A6%E7%BF%92%E7%94%9F-at-tomofun-furbo-pet-camera-4454529853",
       "date": "",
       "matchedKeywords": [],
       "score": 0
