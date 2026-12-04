@@ -1,10 +1,131 @@
 {
-  "generatedAt": "2026-12-02T22:23:31.028Z",
+  "generatedAt": "2026-12-04T01:44:23.014Z",
   "keyword": "E-commerce, Digital Marketing",
   "failures": [
     "Indeed",
-    "104",
-    "LinkedIn"
+    "104"
   ],
-  "jobs": []
+  "jobs": [
+    {
+      "source": "LinkedIn",
+      "title": "Marketing Operations Project Manager",
+      "company": "Cooler Master Solutions",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/marketing-operations-project-manager-at-cooler-master-solutions-4495716217",
+      "date": "",
+      "matchedKeywords": [
+        "marketing",
+        "operations"
+      ],
+      "score": 7
+    },
+    {
+      "source": "LinkedIn",
+      "title": "GL -【國際知名品牌 | 打造下一波話題商品 | 隸屬直屬】行銷主管",
+      "company": "IN Search Management Consultants Co., Ltd 卓恩管理顧問有限公司",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/gl-%E3%80%90%E5%9C%8B%E9%9A%9B%E7%9F%A5%E5%90%8D%E5%93%81%E7%89%8C-%E6%89%93%E9%80%A0%E4%B8%8B%E4%B8%80%E6%B3%A2%E8%A9%B1%E9%A1%8C%E5%95%86%E5%93%81-%E9%9A%B8%E5%B1%AC%E7%9B%B4%E5%B1%AC%E3%80%91%E8%A1%8C%E9%8A%B7%E4%B8%BB%E7%AE%A1-at-in-search-management-consultants-co-ltd-%E5%8D%93%E6%81%A9%E7%AE%A1%E7%90%86%E9%A1%A7%E5%95%8F%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-4497102817",
+      "date": "",
+      "matchedKeywords": [
+        "management"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Brand Specialist (Media)",
+      "company": "Procter & Gamble",
+      "location": "Taiwan, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/brand-specialist-media-at-procter-gamble-4495707399",
+      "date": "",
+      "matchedKeywords": [
+        "brand"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Binance Accelerator Program -Earn Operations",
+      "company": "Binance",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/binance-accelerator-program-earn-operations-at-binance-4481176945",
+      "date": "",
+      "matchedKeywords": [
+        "operations"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Binance Accelerator Program - Affiliate Operations",
+      "company": "Binance",
+      "location": "Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/binance-accelerator-program-affiliate-operations-at-binance-4480747368",
+      "date": "",
+      "matchedKeywords": [
+        "operations"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "(Sr) Omnichannel Engagement Specialist",
+      "company": "Novo Nordisk",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/sr-omnichannel-engagement-specialist-at-novo-nordisk-4479495578",
+      "date": "",
+      "matchedKeywords": [],
+      "score": 0
+    },
+    {
+      "source": "LinkedIn",
+      "title": "CRM Manager - Global Customer Lifecycle Communication",
+      "company": "Tomofun | Furbo Pet Camera",
+      "location": "Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/crm-manager-global-customer-lifecycle-communication-at-tomofun-furbo-pet-camera-4464347179",
+      "date": "",
+      "matchedKeywords": [],
+      "score": 0
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Social Media Supervisor",
+      "company": "Novo Nordisk",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/social-media-supervisor-at-novo-nordisk-4495467743",
+      "date": "",
+      "matchedKeywords": [],
+      "score": 0
+    },
+    {
+      "source": "LinkedIn",
+      "title": "跨境電商 英日文營運專員",
+      "company": "台灣轉送股份有限公司",
+      "location": "Zhongshan District, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/%E8%B7%A8%E5%A2%83%E9%9B%BB%E5%95%86-%E8%8B%B1%E6%97%A5%E6%96%87%E7%87%9F%E9%81%8B%E5%B0%88%E5%93%A1-at-%E5%8F%B0%E7%81%A3%E8%BD%89%E9%80%81%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-4497627045",
+      "date": "",
+      "matchedKeywords": [],
+      "score": 0
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Communication Specialist",
+      "company": "Atlas Copco Group",
+      "location": "Hsinchu County, Taiwan, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/communication-specialist-at-atlas-copco-group-4489208242",
+      "date": "",
+      "matchedKeywords": [],
+      "score": 0
+    }
+  ]
 }
