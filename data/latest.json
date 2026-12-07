@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T08:32:00.667Z",
+  "generatedAt": "2026-12-07T09:26:23.598Z",
   "keyword": "E-commerce, Digital Marketing",
   "failures": [
     "Indeed",
@@ -8,40 +8,81 @@
   "jobs": [
     {
       "source": "LinkedIn",
-      "title": "Product Marketing Specialist",
-      "company": "Supermicro",
-      "location": "Bade District, Taoyuan City, Taiwan",
+      "title": "User Growth & Product Operations Manager",
+      "company": "Confidential",
+      "location": "Taipei, Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/product-marketing-specialist-at-supermicro-4456496469",
+      "url": "https://tw.linkedin.com/jobs/view/user-growth-product-operations-manager-at-confidential-4499237107",
       "date": "",
       "matchedKeywords": [
-        "marketing",
-        "product",
-        "cro"
+        "growth",
+        "operations",
+        "product"
       ],
       "score": 10
     },
     {
       "source": "LinkedIn",
-      "title": "APAC Regional Digital Marketing Specialist",
-      "company": "ASUS",
-      "location": "Taipei City, Taiwan",
+      "title": "B2C Product Growth Hacker",
+      "company": "Perfect Corp.",
+      "location": "New Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/apac-regional-digital-marketing-specialist-at-asus-4473146845",
+      "url": "https://tw.linkedin.com/jobs/view/b2c-product-growth-hacker-at-perfect-corp-4498075812",
       "date": "",
       "matchedKeywords": [
-        "marketing",
-        "digital"
+        "growth",
+        "product"
       ],
       "score": 7
     },
     {
       "source": "LinkedIn",
-      "title": "Senior Marketing Communication Executive",
-      "company": "Samsonite Group APAC & Middle East",
+      "title": "Senior Director, Brand Management",
+      "company": "Coupang",
       "location": "Taipei, Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/senior-marketing-communication-executive-at-samsonite-group-apac-middle-east-4445045962",
+      "url": "https://tw.linkedin.com/jobs/view/senior-director-brand-management-at-coupang-4498037140",
+      "date": "",
+      "matchedKeywords": [
+        "brand",
+        "management"
+      ],
+      "score": 7
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Manager/Senior Manager, Category Planning & Operations (Experience/Mobility Category)",
+      "company": "Klook",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/manager-senior-manager-category-planning-operations-experience-mobility-category-at-klook-4487984545",
+      "date": "",
+      "matchedKeywords": [
+        "operations",
+        "category"
+      ],
+      "score": 7
+    },
+    {
+      "source": "LinkedIn",
+      "title": "E.EMEA eCommerce Digital Specialist",
+      "company": "ASUS",
+      "location": "Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/e-emea-ecommerce-digital-specialist-at-asus-4399397609",
+      "date": "",
+      "matchedKeywords": [
+        "digital"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Global Solution Marketing Specialist (Commercial PC)",
+      "company": "ASUS",
+      "location": "Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/global-solution-marketing-specialist-commercial-pc-at-asus-4402838619",
       "date": "",
       "matchedKeywords": [
         "marketing"
@@ -50,82 +91,42 @@
     },
     {
       "source": "LinkedIn",
-      "title": "APAC Territory Product Manager (區域產品經理-東南亞)",
-      "company": "ASUS",
-      "location": "Taipei City, Taiwan",
+      "title": "Marketing Manager",
+      "company": "Haleon",
+      "location": "Taipei, Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/apac-territory-product-manager-%E5%8D%80%E5%9F%9F%E7%94%A2%E5%93%81%E7%B6%93%E7%90%86-%E6%9D%B1%E5%8D%97%E4%BA%9E-at-asus-4360578047",
+      "url": "https://tw.linkedin.com/jobs/view/marketing-manager-at-haleon-4498087181",
       "date": "",
       "matchedKeywords": [
-        "product"
+        "marketing"
       ],
       "score": 3
     },
     {
       "source": "LinkedIn",
-      "title": "Strategic / Senior Business Development Manager",
-      "company": "ShopBack",
-      "location": "Taipei, Taipei City, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/strategic-senior-business-development-manager-at-shopback-4488911801",
-      "date": "",
-      "matchedKeywords": [],
-      "score": 0
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Account Director",
-      "company": "The Hoffman Agency",
-      "location": "Taipei, Taipei City, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/account-director-at-the-hoffman-agency-4465630966",
-      "date": "",
-      "matchedKeywords": [],
-      "score": 0
-    },
-    {
-      "source": "LinkedIn",
-      "title": "【安達產險】直效行銷部經理",
-      "company": "Chubb",
-      "location": "Taipei, Taipei City, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/%E3%80%90%E5%AE%89%E9%81%94%E7%94%A2%E9%9A%AA%E3%80%91%E7%9B%B4%E6%95%88%E8%A1%8C%E9%8A%B7%E9%83%A8%E7%B6%93%E7%90%86-at-chubb-4498904184",
-      "date": "",
-      "matchedKeywords": [],
-      "score": 0
-    },
-    {
-      "source": "LinkedIn",
-      "title": "品牌發展部主管",
-      "company": "王品餐飲股份有限公司",
-      "location": "Taichung City, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/%E5%93%81%E7%89%8C%E7%99%BC%E5%B1%95%E9%83%A8%E4%B8%BB%E7%AE%A1-at-%E7%8E%8B%E5%93%81%E9%A4%90%E9%A3%B2%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-4498953228",
-      "date": "",
-      "matchedKeywords": [],
-      "score": 0
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Manager/ Associate Manager, Business Development (Experience & Mobility)",
-      "company": "Klook",
+      "title": "Assistant Brand Manager, Adult Nutrition",
+      "company": "Nestlé",
       "location": "Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/manager-associate-manager-business-development-experience-mobility-at-klook-4482889991",
+      "url": "https://tw.linkedin.com/jobs/view/assistant-brand-manager-adult-nutrition-at-nestl%C3%A9-4495906734",
       "date": "",
-      "matchedKeywords": [],
-      "score": 0
+      "matchedKeywords": [
+        "brand"
+      ],
+      "score": 3
     },
     {
       "source": "LinkedIn",
-      "title": "Partnerships Manager",
-      "company": "WildBrain CPLG",
+      "title": "Senior Marketing Associate (Project)",
+      "company": "CASETiFY",
       "location": "Taipei, Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/partnerships-manager-at-wildbrain-cplg-4490706690",
+      "url": "https://tw.linkedin.com/jobs/view/senior-marketing-associate-project-at-casetify-4496426749",
       "date": "",
-      "matchedKeywords": [],
-      "score": 0
+      "matchedKeywords": [
+        "marketing"
+      ],
+      "score": 3
     }
   ]
 }
