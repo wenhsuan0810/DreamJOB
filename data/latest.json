@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T16:03:54.398Z",
+  "generatedAt": "2026-12-12T15:20:57.764Z",
   "keyword": "E-commerce, Digital Marketing",
   "failures": [
     "Indeed",
@@ -8,93 +8,39 @@
   "jobs": [
     {
       "source": "LinkedIn",
-      "title": "User Growth & Product Operations Manager",
-      "company": "Confidential",
+      "title": "Senior Sales Manager / Sales Director – Integrated Marketing Solutions",
+      "company": "PressLogic",
       "location": "Taipei, Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/user-growth-product-operations-manager-at-confidential-4499237107",
-      "date": "",
-      "matchedKeywords": [
-        "growth",
-        "operations",
-        "product"
-      ],
-      "score": 10
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Senior Data Analyst (Growth Marketing)",
-      "company": "Coupang",
-      "location": "Taipei, Taipei City, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/senior-data-analyst-growth-marketing-at-coupang-4500126081",
+      "url": "https://tw.linkedin.com/jobs/view/senior-sales-manager-sales-director-%E2%80%93-integrated-marketing-solutions-at-presslogic-4500124475",
       "date": "",
       "matchedKeywords": [
         "marketing",
-        "growth"
+        "sales"
       ],
       "score": 7
     },
     {
       "source": "LinkedIn",
-      "title": "Staff－Market Development and Brand Marketing－Tax－T&L",
-      "company": "Deloitte",
-      "location": "Taipei, Taipei City, Taiwan",
+      "title": "Market Analyst/Marketing Manager – IoT & Digital Consumer Electronics",
+      "company": "TSMC",
+      "location": "Hsinchu City, Taiwan, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/staff%EF%BC%8Dmarket-development-and-brand-marketing%EF%BC%8Dtax%EF%BC%8Dt-l-at-deloitte-4454006389",
+      "url": "https://tw.linkedin.com/jobs/view/market-analyst-marketing-manager-%E2%80%93-iot-digital-consumer-electronics-at-tsmc-4432076814",
       "date": "",
       "matchedKeywords": [
         "marketing",
-        "brand"
-      ],
-      "score": 7
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Associate Manager, Digital Transformation",
-      "company": "dentsu",
-      "location": "Taipei–Keelung Metropolitan area",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/associate-manager-digital-transformation-at-dentsu-4500132742",
-      "date": "",
-      "matchedKeywords": [
         "digital"
       ],
-      "score": 3
+      "score": 7
     },
     {
       "source": "LinkedIn",
-      "title": "(Sr.) Global e-Commerce Specialist",
+      "title": "Senior Global Omnichannel Marketing Specialist",
       "company": "ASUS",
       "location": "Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/sr-global-e-commerce-specialist-at-asus-4500111137",
-      "date": "",
-      "matchedKeywords": [
-        "e-commerce"
-      ],
-      "score": 3
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Accelerated Growth Consultant, Google Customer Solutions (English, Chinese)",
-      "company": "Google",
-      "location": "Taipei, Taipei City, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/accelerated-growth-consultant-google-customer-solutions-english-chinese-at-google-4492161352",
-      "date": "",
-      "matchedKeywords": [
-        "growth"
-      ],
-      "score": 3
-    },
-    {
-      "source": "LinkedIn",
-      "title": "APAC Channel Marketing Specialist",
-      "company": "WD",
-      "location": "Taipei, Taipei City, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/apac-channel-marketing-specialist-at-wd-4499102458",
+      "url": "https://tw.linkedin.com/jobs/view/senior-global-omnichannel-marketing-specialist-at-asus-4438458322",
       "date": "",
       "matchedKeywords": [
         "marketing"
@@ -103,11 +49,24 @@
     },
     {
       "source": "LinkedIn",
-      "title": "Livestream Growth Intern_Jan 2027",
-      "company": "Carousell Group",
+      "title": "Director, Digital Platform",
+      "company": "Michael Page",
       "location": "Taipei, Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/livestream-growth-intern-jan-2027-at-carousell-group-4499123826",
+      "url": "https://tw.linkedin.com/jobs/view/director-digital-platform-at-michael-page-4501384413",
+      "date": "",
+      "matchedKeywords": [
+        "digital"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Senior Global CRM & Membership Growth Specialist",
+      "company": "ASUS",
+      "location": "Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/senior-global-crm-membership-growth-specialist-at-asus-4438452466",
       "date": "",
       "matchedKeywords": [
         "growth"
@@ -116,14 +75,68 @@
     },
     {
       "source": "LinkedIn",
-      "title": "Binance Accelerator Program - Ads Implementation",
-      "company": "Binance",
-      "location": "Taipei, Taipei City, Taiwan",
+      "title": "Amazon Product Researcher",
+      "company": "Clearwaters LLC",
+      "location": "Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/binance-accelerator-program-ads-implementation-at-binance-4484158834",
+      "url": "https://tw.linkedin.com/jobs/view/amazon-product-researcher-at-clearwaters-llc-4501708071",
       "date": "",
-      "matchedKeywords": [],
-      "score": 0
+      "matchedKeywords": [
+        "product"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Corporate Sustainability Engagement & Strategy Manager",
+      "company": "TSMC",
+      "location": "Hsinchu City, Taiwan, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/corporate-sustainability-engagement-strategy-manager-at-tsmc-4413947280",
+      "date": "",
+      "matchedKeywords": [
+        "strategy"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Student CMO (Campus Marketing Officer - Marketing Intern)",
+      "company": "Barnes & Noble Education, Inc.",
+      "location": "Hsinchu County, Taiwan, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/student-cmo-campus-marketing-officer-marketing-intern-at-barnes-noble-education-inc-4501078037",
+      "date": "",
+      "matchedKeywords": [
+        "marketing"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Customer Success Manager, APAC (Taiwan)",
+      "company": "FastSpring",
+      "location": "Taiwan, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/customer-success-manager-apac-taiwan-at-fastspring-4501530003",
+      "date": "",
+      "matchedKeywords": [
+        "taiwan"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Senior Global Channel Marketing Specialist",
+      "company": "ASUS",
+      "location": "Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/senior-global-channel-marketing-specialist-at-asus-4465995993",
+      "date": "",
+      "matchedKeywords": [
+        "marketing"
+      ],
+      "score": 3
     }
   ]
 }
