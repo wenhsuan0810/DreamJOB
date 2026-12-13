@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T15:20:57.764Z",
+  "generatedAt": "2026-12-13T14:08:10.631Z",
   "keyword": "E-commerce, Digital Marketing",
   "failures": [
     "Indeed",
@@ -8,39 +8,66 @@
   "jobs": [
     {
       "source": "LinkedIn",
-      "title": "Senior Sales Manager / Sales Director – Integrated Marketing Solutions",
-      "company": "PressLogic",
-      "location": "Taipei, Taipei City, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/senior-sales-manager-sales-director-%E2%80%93-integrated-marketing-solutions-at-presslogic-4500124475",
-      "date": "",
-      "matchedKeywords": [
-        "marketing",
-        "sales"
-      ],
-      "score": 7
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Market Analyst/Marketing Manager – IoT & Digital Consumer Electronics",
-      "company": "TSMC",
-      "location": "Hsinchu City, Taiwan, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/market-analyst-marketing-manager-%E2%80%93-iot-digital-consumer-electronics-at-tsmc-4432076814",
-      "date": "",
-      "matchedKeywords": [
-        "marketing",
-        "digital"
-      ],
-      "score": 7
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Senior Global Omnichannel Marketing Specialist",
-      "company": "ASUS",
+      "title": "Sr. Strategy & Operations Manager - Earner Growth",
+      "company": "Uber",
       "location": "Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/senior-global-omnichannel-marketing-specialist-at-asus-4438458322",
+      "url": "https://tw.linkedin.com/jobs/view/sr-strategy-operations-manager-earner-growth-at-uber-4485375185",
+      "date": "",
+      "matchedKeywords": [
+        "strategy",
+        "growth",
+        "operations"
+      ],
+      "score": 10
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Strategy & Operations Manager - Earner Lifecycle",
+      "company": "Uber",
+      "location": "Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/strategy-operations-manager-earner-lifecycle-at-uber-4485374288",
+      "date": "",
+      "matchedKeywords": [
+        "strategy",
+        "operations"
+      ],
+      "score": 7
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Digital Manager",
+      "company": "Haleon",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/digital-manager-at-haleon-4497530214",
+      "date": "",
+      "matchedKeywords": [
+        "digital"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Campaign Executive",
+      "company": "Appier",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/campaign-executive-at-appier-4192065008",
+      "date": "",
+      "matchedKeywords": [
+        "campaign"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Marketing Manager, APAC Operating Unit, Caltrate",
+      "company": "Haleon",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/marketing-manager-apac-operating-unit-caltrate-at-haleon-4496871777",
       "date": "",
       "matchedKeywords": [
         "marketing"
@@ -49,76 +76,11 @@
     },
     {
       "source": "LinkedIn",
-      "title": "Director, Digital Platform",
-      "company": "Michael Page",
-      "location": "Taipei, Taipei City, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/director-digital-platform-at-michael-page-4501384413",
-      "date": "",
-      "matchedKeywords": [
-        "digital"
-      ],
-      "score": 3
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Senior Global CRM & Membership Growth Specialist",
-      "company": "ASUS",
-      "location": "Taipei City, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/senior-global-crm-membership-growth-specialist-at-asus-4438452466",
-      "date": "",
-      "matchedKeywords": [
-        "growth"
-      ],
-      "score": 3
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Amazon Product Researcher",
-      "company": "Clearwaters LLC",
+      "title": "Taiwan Online Language School Franchise Partnership",
+      "company": "Lingua Learn Franchise Group",
       "location": "Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/amazon-product-researcher-at-clearwaters-llc-4501708071",
-      "date": "",
-      "matchedKeywords": [
-        "product"
-      ],
-      "score": 3
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Corporate Sustainability Engagement & Strategy Manager",
-      "company": "TSMC",
-      "location": "Hsinchu City, Taiwan, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/corporate-sustainability-engagement-strategy-manager-at-tsmc-4413947280",
-      "date": "",
-      "matchedKeywords": [
-        "strategy"
-      ],
-      "score": 3
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Student CMO (Campus Marketing Officer - Marketing Intern)",
-      "company": "Barnes & Noble Education, Inc.",
-      "location": "Hsinchu County, Taiwan, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/student-cmo-campus-marketing-officer-marketing-intern-at-barnes-noble-education-inc-4501078037",
-      "date": "",
-      "matchedKeywords": [
-        "marketing"
-      ],
-      "score": 3
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Customer Success Manager, APAC (Taiwan)",
-      "company": "FastSpring",
-      "location": "Taiwan, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/customer-success-manager-apac-taiwan-at-fastspring-4501530003",
+      "url": "https://tw.linkedin.com/jobs/view/taiwan-online-language-school-franchise-partnership-at-lingua-learn-franchise-group-4501591433",
       "date": "",
       "matchedKeywords": [
         "taiwan"
@@ -127,16 +89,51 @@
     },
     {
       "source": "LinkedIn",
-      "title": "Senior Global Channel Marketing Specialist",
-      "company": "ASUS",
-      "location": "Taipei City, Taiwan",
+      "title": "Marketing",
+      "company": "Monolithic Power Systems",
+      "location": "Hsinchu City, Taiwan, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/senior-global-channel-marketing-specialist-at-asus-4465995993",
+      "url": "https://tw.linkedin.com/jobs/view/marketing-at-monolithic-power-systems-4279438428",
       "date": "",
       "matchedKeywords": [
         "marketing"
       ],
       "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Semiconductor Industry Expert, Marketing & Strategic Communications Consultancy ( REMOTE )",
+      "company": "Genesis Partners",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/semiconductor-industry-expert-marketing-strategic-communications-consultancy-remote-at-genesis-partners-4500906725",
+      "date": "",
+      "matchedKeywords": [
+        "marketing"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Technical Solution Engineer (Greater China Region)",
+      "company": "Appier",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/technical-solution-engineer-greater-china-region-at-appier-4469167750",
+      "date": "",
+      "matchedKeywords": [],
+      "score": 0
+    },
+    {
+      "source": "LinkedIn",
+      "title": "知名外商飲料公司：Commercial Leadership Assistant Manager / Manager",
+      "company": "Adecco",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/%E7%9F%A5%E5%90%8D%E5%A4%96%E5%95%86%E9%A3%B2%E6%96%99%E5%85%AC%E5%8F%B8%EF%BC%9Acommercial-leadership-assistant-manager-manager-at-adecco-4492919139",
+      "date": "",
+      "matchedKeywords": [],
+      "score": 0
     }
   ]
 }
