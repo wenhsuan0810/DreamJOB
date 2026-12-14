@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T14:08:10.631Z",
+  "generatedAt": "2026-12-14T15:15:27.896Z",
   "keyword": "E-commerce, Digital Marketing",
   "failures": [
     "Indeed",
@@ -8,30 +8,44 @@
   "jobs": [
     {
       "source": "LinkedIn",
-      "title": "Sr. Strategy & Operations Manager - Earner Growth",
-      "company": "Uber",
-      "location": "Taipei City, Taiwan",
+      "title": "Marketing & Content Assistant",
+      "company": "Yonyou Taiwan｜用友台灣",
+      "location": "Taipei, Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/sr-strategy-operations-manager-earner-growth-at-uber-4485375185",
+      "url": "https://tw.linkedin.com/jobs/view/marketing-content-assistant-at-yonyou-taiwan%EF%BD%9C%E7%94%A8%E5%8F%8B%E5%8F%B0%E7%81%A3-4456089850",
       "date": "",
       "matchedKeywords": [
-        "strategy",
-        "growth",
-        "operations"
+        "content",
+        "marketing",
+        "taiwan"
       ],
       "score": 10
     },
     {
       "source": "LinkedIn",
-      "title": "Strategy & Operations Manager - Earner Lifecycle",
-      "company": "Uber",
-      "location": "Taipei City, Taiwan",
+      "title": "Global Head of Brand Marketing",
+      "company": "Binance",
+      "location": "Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/strategy-operations-manager-earner-lifecycle-at-uber-4485374288",
+      "url": "https://tw.linkedin.com/jobs/view/global-head-of-brand-marketing-at-binance-4500964707",
       "date": "",
       "matchedKeywords": [
-        "strategy",
-        "operations"
+        "marketing",
+        "brand"
+      ],
+      "score": 7
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Marketing & PR Manager, Charles & Keith Taiwan",
+      "company": "CHARLES & KEITH GROUP",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/marketing-pr-manager-charles-keith-taiwan-at-charles-keith-group-4467178956",
+      "date": "",
+      "matchedKeywords": [
+        "marketing",
+        "taiwan"
       ],
       "score": 7
     },
@@ -50,14 +64,53 @@
     },
     {
       "source": "LinkedIn",
-      "title": "Campaign Executive",
-      "company": "Appier",
-      "location": "Taipei, Taipei City, Taiwan",
+      "title": "Product Manager",
+      "company": "Coupang 酷澎",
+      "location": "Taipei–Keelung Metropolitan area",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/campaign-executive-at-appier-4192065008",
+      "url": "https://tw.linkedin.com/jobs/view/product-manager-at-coupang-%E9%85%B7%E6%BE%8E-4500962562",
       "date": "",
       "matchedKeywords": [
-        "campaign"
+        "product"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Growth Data Analyst",
+      "company": "Crypto.com",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/growth-data-analyst-at-crypto-com-4484357112",
+      "date": "",
+      "matchedKeywords": [
+        "growth"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Industry Manager, Export, Large Customer Sales",
+      "company": "Google",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/industry-manager-export-large-customer-sales-at-google-4501229658",
+      "date": "",
+      "matchedKeywords": [
+        "sales"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Amazon Product Researcher",
+      "company": "Clearwaters LLC",
+      "location": "Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/amazon-product-researcher-at-clearwaters-llc-4501912295",
+      "date": "",
+      "matchedKeywords": [
+        "product"
       ],
       "score": 3
     },
@@ -76,61 +129,11 @@
     },
     {
       "source": "LinkedIn",
-      "title": "Taiwan Online Language School Franchise Partnership",
-      "company": "Lingua Learn Franchise Group",
-      "location": "Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/taiwan-online-language-school-franchise-partnership-at-lingua-learn-franchise-group-4501591433",
-      "date": "",
-      "matchedKeywords": [
-        "taiwan"
-      ],
-      "score": 3
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Marketing",
-      "company": "Monolithic Power Systems",
-      "location": "Hsinchu City, Taiwan, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/marketing-at-monolithic-power-systems-4279438428",
-      "date": "",
-      "matchedKeywords": [
-        "marketing"
-      ],
-      "score": 3
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Semiconductor Industry Expert, Marketing & Strategic Communications Consultancy ( REMOTE )",
-      "company": "Genesis Partners",
+      "title": "Shopee APP - Business Analyst 商業分析(SMT & Mall Projects) / Business Development 商業營運部",
+      "company": "Shopee",
       "location": "Taipei, Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/semiconductor-industry-expert-marketing-strategic-communications-consultancy-remote-at-genesis-partners-4500906725",
-      "date": "",
-      "matchedKeywords": [
-        "marketing"
-      ],
-      "score": 3
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Technical Solution Engineer (Greater China Region)",
-      "company": "Appier",
-      "location": "Taipei, Taipei City, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/technical-solution-engineer-greater-china-region-at-appier-4469167750",
-      "date": "",
-      "matchedKeywords": [],
-      "score": 0
-    },
-    {
-      "source": "LinkedIn",
-      "title": "知名外商飲料公司：Commercial Leadership Assistant Manager / Manager",
-      "company": "Adecco",
-      "location": "Taipei, Taipei City, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/%E7%9F%A5%E5%90%8D%E5%A4%96%E5%95%86%E9%A3%B2%E6%96%99%E5%85%AC%E5%8F%B8%EF%BC%9Acommercial-leadership-assistant-manager-manager-at-adecco-4492919139",
+      "url": "https://tw.linkedin.com/jobs/view/shopee-app-business-analyst-%E5%95%86%E6%A5%AD%E5%88%86%E6%9E%90-smt-mall-projects-business-development-%E5%95%86%E6%A5%AD%E7%87%9F%E9%81%8B%E9%83%A8-at-shopee-4500965831",
       "date": "",
       "matchedKeywords": [],
       "score": 0
