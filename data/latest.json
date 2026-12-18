@@ -1,10 +1,145 @@
 {
-  "generatedAt": "2026-12-17T06:52:31.691Z",
+  "generatedAt": "2026-12-18T06:14:02.849Z",
   "keyword": "E-commerce, Digital Marketing",
   "failures": [
     "Indeed",
-    "104",
-    "LinkedIn"
+    "104"
   ],
-  "jobs": []
+  "jobs": [
+    {
+      "source": "LinkedIn",
+      "title": "Digital Marketing Manager",
+      "company": "Appier",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/digital-marketing-manager-at-appier-4495247859",
+      "date": "",
+      "matchedKeywords": [
+        "marketing",
+        "digital"
+      ],
+      "score": 7
+    },
+    {
+      "source": "LinkedIn",
+      "title": "[L'OREAL Taiwan] E-Commerce Lead",
+      "company": "L'Oréal",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/l-oreal-taiwan-e-commerce-lead-at-l-or%C3%A9al-4501462772",
+      "date": "",
+      "matchedKeywords": [
+        "e-commerce",
+        "taiwan"
+      ],
+      "score": 7
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Head of Marketing, Taiwan & Japan",
+      "company": "Omnichat",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/head-of-marketing-taiwan-japan-at-omnichat-4502340610",
+      "date": "",
+      "matchedKeywords": [
+        "marketing",
+        "taiwan"
+      ],
+      "score": 7
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Global Product Marketing (Commercial PC)",
+      "company": "ASUS",
+      "location": "Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/global-product-marketing-commercial-pc-at-asus-4458888493",
+      "date": "",
+      "matchedKeywords": [
+        "marketing",
+        "product"
+      ],
+      "score": 7
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Growth Manager (Taiwan)",
+      "company": "OKX",
+      "location": "Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/growth-manager-taiwan-at-okx-4468550204",
+      "date": "",
+      "matchedKeywords": [
+        "growth",
+        "taiwan"
+      ],
+      "score": 7
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Online Marketing Planning Analyst - Marketing",
+      "company": "Shopee",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/online-marketing-planning-analyst-marketing-at-shopee-4502346414",
+      "date": "",
+      "matchedKeywords": [
+        "marketing"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Senior Marketing Associate - Retention 資深會員經營專員",
+      "company": "Lalamove",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/senior-marketing-associate-retention-%E8%B3%87%E6%B7%B1%E6%9C%83%E5%93%A1%E7%B6%93%E7%87%9F%E5%B0%88%E5%93%A1-at-lalamove-4470280621",
+      "date": "",
+      "matchedKeywords": [
+        "marketing"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Social Marketing Manager (社群行銷主任)",
+      "company": "ASUS",
+      "location": "Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/social-marketing-manager-%E7%A4%BE%E7%BE%A4%E8%A1%8C%E9%8A%B7%E4%B8%BB%E4%BB%BB-at-asus-4353533389",
+      "date": "",
+      "matchedKeywords": [
+        "marketing"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Brand Supervisor",
+      "company": "BettingJobs",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/brand-supervisor-at-bettingjobs-4501665930",
+      "date": "",
+      "matchedKeywords": [
+        "brand"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Contract Marketing Associate",
+      "company": "ShopBack",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/contract-marketing-associate-at-shopback-4493411275",
+      "date": "",
+      "matchedKeywords": [
+        "marketing"
+      ],
+      "score": 3
+    }
+  ]
 }
