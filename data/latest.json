@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T06:14:02.849Z",
+  "generatedAt": "2026-12-19T05:55:09.588Z",
   "keyword": "E-commerce, Digital Marketing",
   "failures": [
     "Indeed",
@@ -8,53 +8,69 @@
   "jobs": [
     {
       "source": "LinkedIn",
-      "title": "Digital Marketing Manager",
-      "company": "Appier",
-      "location": "Taipei, Taipei City, Taiwan",
+      "title": "Global Head of Brand Marketing (Consumer Brand/Multinational/Strategy)",
+      "company": "Black Pen Recruitment",
+      "location": "Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/digital-marketing-manager-at-appier-4495247859",
+      "url": "https://tw.linkedin.com/jobs/view/global-head-of-brand-marketing-consumer-brand-multinational-strategy-at-black-pen-recruitment-4503991016",
       "date": "",
       "matchedKeywords": [
         "marketing",
+        "strategy",
+        "brand"
+      ],
+      "score": 10
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Digital Product Marketing Manager",
+      "company": "Intuitive",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/digital-product-marketing-manager-at-intuitive-4495579755",
+      "date": "",
+      "matchedKeywords": [
+        "marketing",
+        "product",
         "digital"
       ],
-      "score": 7
+      "score": 10
     },
     {
       "source": "LinkedIn",
-      "title": "[L'OREAL Taiwan] E-Commerce Lead",
-      "company": "L'Oréal",
-      "location": "Taipei, Taipei City, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/l-oreal-taiwan-e-commerce-lead-at-l-or%C3%A9al-4501462772",
-      "date": "",
-      "matchedKeywords": [
-        "e-commerce",
-        "taiwan"
-      ],
-      "score": 7
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Head of Marketing, Taiwan & Japan",
-      "company": "Omnichat",
-      "location": "Taipei, Taipei City, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/head-of-marketing-taiwan-japan-at-omnichat-4502340610",
-      "date": "",
-      "matchedKeywords": [
-        "marketing",
-        "taiwan"
-      ],
-      "score": 7
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Global Product Marketing (Commercial PC)",
+      "title": "Regional E-Commerce Growth Manager",
       "company": "ASUS",
       "location": "Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/global-product-marketing-commercial-pc-at-asus-4458888493",
+      "url": "https://tw.linkedin.com/jobs/view/regional-e-commerce-growth-manager-at-asus-4447327415",
+      "date": "",
+      "matchedKeywords": [
+        "e-commerce",
+        "growth"
+      ],
+      "score": 7
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Assistant Brand Manager Marketing",
+      "company": "喬山健康科技股份有限公司",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/assistant-brand-manager-marketing-at-%E5%96%AC%E5%B1%B1%E5%81%A5%E5%BA%B7%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-4502909819",
+      "date": "",
+      "matchedKeywords": [
+        "marketing",
+        "brand"
+      ],
+      "score": 7
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Product Marketing Director, Video & Data Connectivity",
+      "company": "Synaptics Incorporated",
+      "location": "Hsinchu County, Taiwan, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/product-marketing-director-video-data-connectivity-at-synaptics-incorporated-4489153411",
       "date": "",
       "matchedKeywords": [
         "marketing",
@@ -64,25 +80,24 @@
     },
     {
       "source": "LinkedIn",
-      "title": "Growth Manager (Taiwan)",
-      "company": "OKX",
+      "title": "Assistant Manager, Marketing & Communications",
+      "company": "Invesco",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/assistant-manager-marketing-communications-at-invesco-4495817120",
+      "date": "",
+      "matchedKeywords": [
+        "marketing"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Mandarin/English Bilingual B2B Marketing Specialist (WeChat)",
+      "company": "BruntWork",
       "location": "Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/growth-manager-taiwan-at-okx-4468550204",
-      "date": "",
-      "matchedKeywords": [
-        "growth",
-        "taiwan"
-      ],
-      "score": 7
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Online Marketing Planning Analyst - Marketing",
-      "company": "Shopee",
-      "location": "Taipei, Taipei City, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/online-marketing-planning-analyst-marketing-at-shopee-4502346414",
+      "url": "https://tw.linkedin.com/jobs/view/mandarin-english-bilingual-b2b-marketing-specialist-wechat-at-bruntwork-4502536522",
       "date": "",
       "matchedKeywords": [
         "marketing"
@@ -91,11 +106,11 @@
     },
     {
       "source": "LinkedIn",
-      "title": "Senior Marketing Associate - Retention 資深會員經營專員",
-      "company": "Lalamove",
+      "title": "Marketing Manager",
+      "company": "CHANEL",
       "location": "Taipei, Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/senior-marketing-associate-retention-%E8%B3%87%E6%B7%B1%E6%9C%83%E5%93%A1%E7%B6%93%E7%87%9F%E5%B0%88%E5%93%A1-at-lalamove-4470280621",
+      "url": "https://tw.linkedin.com/jobs/view/marketing-manager-at-chanel-4486758922",
       "date": "",
       "matchedKeywords": [
         "marketing"
@@ -104,42 +119,14 @@
     },
     {
       "source": "LinkedIn",
-      "title": "Social Marketing Manager (社群行銷主任)",
-      "company": "ASUS",
-      "location": "Taipei City, Taiwan",
+      "title": "EC KA",
+      "company": "Adecco",
+      "location": "Taipei–Keelung Metropolitan area",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/social-marketing-manager-%E7%A4%BE%E7%BE%A4%E8%A1%8C%E9%8A%B7%E4%B8%BB%E4%BB%BB-at-asus-4353533389",
+      "url": "https://tw.linkedin.com/jobs/view/ec-ka-at-adecco-4503968449",
       "date": "",
-      "matchedKeywords": [
-        "marketing"
-      ],
-      "score": 3
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Brand Supervisor",
-      "company": "BettingJobs",
-      "location": "Taipei, Taipei City, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/brand-supervisor-at-bettingjobs-4501665930",
-      "date": "",
-      "matchedKeywords": [
-        "brand"
-      ],
-      "score": 3
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Contract Marketing Associate",
-      "company": "ShopBack",
-      "location": "Taipei, Taipei City, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/contract-marketing-associate-at-shopback-4493411275",
-      "date": "",
-      "matchedKeywords": [
-        "marketing"
-      ],
-      "score": 3
+      "matchedKeywords": [],
+      "score": 0
     }
   ]
 }
