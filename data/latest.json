@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T06:53:10.896Z",
+  "generatedAt": "2026-12-22T07:18:18.507Z",
   "keyword": "E-commerce, Digital Marketing",
   "failures": [
     "Indeed",
@@ -8,80 +8,93 @@
   "jobs": [
     {
       "source": "LinkedIn",
-      "title": "E-Commerce Marketplace Specialist — California Eyewear, Cycling & Action Sports Brand",
-      "company": "SUPACAZ",
-      "location": "Taipei City, Taipei City, Taiwan",
+      "title": "Digital Content Media Specialist",
+      "company": "FOREO",
+      "location": "Taiwan, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/e-commerce-marketplace-specialist-%E2%80%94-california-eyewear-cycling-action-sports-brand-at-supacaz-4502829990",
+      "url": "https://tw.linkedin.com/jobs/view/digital-content-media-specialist-at-foreo-4493731554",
       "date": "",
       "matchedKeywords": [
-        "e-commerce",
-        "brand",
-        "marketplace"
-      ],
-      "score": 10
-    },
-    {
-      "source": "LinkedIn",
-      "title": "整合行銷經理／副理 Digital Marketing Manager（遊留學事業部）",
-      "company": "TutorABC",
-      "location": "Taipei, Taipei City, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/%E6%95%B4%E5%90%88%E8%A1%8C%E9%8A%B7%E7%B6%93%E7%90%86%EF%BC%8F%E5%89%AF%E7%90%86-digital-marketing-manager%EF%BC%88%E9%81%8A%E7%95%99%E5%AD%B8%E4%BA%8B%E6%A5%AD%E9%83%A8%EF%BC%89-at-tutorabc-4483411408",
-      "date": "",
-      "matchedKeywords": [
-        "marketing",
+        "content",
         "digital"
       ],
       "score": 7
     },
     {
       "source": "LinkedIn",
-      "title": "Senior Growth Operations Manager (TradFi Ops - GC)",
-      "company": "Binance",
-      "location": "Taiwan",
+      "title": "Brand Manager, Taiwan",
+      "company": "SharkNinja APAC",
+      "location": "Taipei, Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/senior-growth-operations-manager-tradfi-ops-gc-at-binance-4503625920",
+      "url": "https://tw.linkedin.com/jobs/view/brand-manager-taiwan-at-sharkninja-apac-4423170997",
       "date": "",
       "matchedKeywords": [
-        "growth",
-        "operations"
+        "taiwan",
+        "brand"
       ],
       "score": 7
     },
     {
       "source": "LinkedIn",
-      "title": "Global Social Media Director — California Eyewear, Cycling & Action Sports Brand",
-      "company": "SUPACAZ",
-      "location": "Taipei City, Taipei City, Taiwan",
+      "title": "General Manager - Cross-border Ecommerce Logistics (Taiwan & Japan)",
+      "company": "Not Another Headhunting Company",
+      "location": "Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/global-social-media-director-%E2%80%94-california-eyewear-cycling-action-sports-brand-at-supacaz-4502842506",
+      "url": "https://tw.linkedin.com/jobs/view/general-manager-cross-border-ecommerce-logistics-taiwan-japan-at-not-another-headhunting-company-4504855391",
       "date": "",
       "matchedKeywords": [
+        "taiwan",
+        "cro"
+      ],
+      "score": 7
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Brand Marketing Specialist",
+      "company": "Texas Instruments",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/brand-marketing-specialist-at-texas-instruments-4504413554",
+      "date": "",
+      "matchedKeywords": [
+        "marketing",
         "brand"
+      ],
+      "score": 7
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Digital Manager",
+      "company": "Haleon",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/digital-manager-at-haleon-4505134212",
+      "date": "",
+      "matchedKeywords": [
+        "digital"
       ],
       "score": 3
     },
     {
       "source": "LinkedIn",
-      "title": "Account Manager, Advertising Solution - Taiwan",
+      "title": "Campaign Analyst",
       "company": "Appier",
       "location": "Taipei, Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/account-manager-advertising-solution-taiwan-at-appier-4360790817",
+      "url": "https://tw.linkedin.com/jobs/view/campaign-analyst-at-appier-4192061605",
       "date": "",
       "matchedKeywords": [
-        "taiwan"
+        "campaign"
       ],
       "score": 3
     },
     {
       "source": "LinkedIn",
       "title": "Marketing Manager",
-      "company": "Samsonite",
+      "company": "Winsun Group Vietnam",
       "location": "Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/marketing-manager-at-samsonite-4477751759",
+      "url": "https://tw.linkedin.com/jobs/view/marketing-manager-at-winsun-group-vietnam-4502104541",
       "date": "",
       "matchedKeywords": [
         "marketing"
@@ -90,48 +103,35 @@
     },
     {
       "source": "LinkedIn",
-      "title": "Mobile Gaming & GPU Technology Marketing",
-      "company": "MediaTek",
-      "location": "Hsinchu, Taiwan, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/mobile-gaming-gpu-technology-marketing-at-mediatek-4405140909",
-      "date": "",
-      "matchedKeywords": [
-        "marketing"
-      ],
-      "score": 3
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Business Operations Specialist - Process Automation",
-      "company": "inline",
-      "location": "Taipei City, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/business-operations-specialist-process-automation-at-inline-4490272298",
-      "date": "",
-      "matchedKeywords": [
-        "operations"
-      ],
-      "score": 3
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Key Account Manager (Online Affiliates)",
-      "company": "ShopBack",
+      "title": "TW Retail Channel Marketing Specialist",
+      "company": "Logitech",
       "location": "Taipei, Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/key-account-manager-online-affiliates-at-shopback-4432790263",
+      "url": "https://tw.linkedin.com/jobs/view/tw-retail-channel-marketing-specialist-at-logitech-4504805128",
+      "date": "",
+      "matchedKeywords": [
+        "marketing"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Global Retail Media Specialist",
+      "company": "Corsair",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/global-retail-media-specialist-at-corsair-4505148945",
       "date": "",
       "matchedKeywords": [],
       "score": 0
     },
     {
       "source": "LinkedIn",
-      "title": "【Vesta Association】 數位行銷實習生",
-      "company": "Tomofun | Furbo Pet Camera",
-      "location": "Taipei City, Taiwan",
+      "title": "Affiliate Relationship Manager (APAC)",
+      "company": "Binance",
+      "location": "Taipei, Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/%E3%80%90vesta-association%E3%80%91-%E6%95%B8%E4%BD%8D%E8%A1%8C%E9%8A%B7%E5%AF%A6%E7%BF%92%E7%94%9F-at-tomofun-furbo-pet-camera-4454529853",
+      "url": "https://tw.linkedin.com/jobs/view/affiliate-relationship-manager-apac-at-binance-4504440026",
       "date": "",
       "matchedKeywords": [],
       "score": 0
