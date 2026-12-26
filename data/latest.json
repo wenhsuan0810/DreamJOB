@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T07:23:32.650Z",
+  "generatedAt": "2026-12-26T06:58:40.316Z",
   "keyword": "E-commerce, Digital Marketing",
   "failures": [
     "Indeed",
@@ -8,64 +8,80 @@
   "jobs": [
     {
       "source": "LinkedIn",
-      "title": "Garena - Marketing Associate (Strategy Team)",
-      "company": "Garena",
+      "title": "Digital Marketing Specialist / Sr. Specialist",
+      "company": "Shiseido",
       "location": "Taipei, Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/garena-marketing-associate-strategy-team-at-garena-4504979778",
+      "url": "https://tw.linkedin.com/jobs/view/digital-marketing-specialist-sr-specialist-at-shiseido-4490308708",
       "date": "",
       "matchedKeywords": [
         "marketing",
-        "strategy"
+        "digital"
       ],
       "score": 7
     },
     {
       "source": "LinkedIn",
-      "title": "SA11773 Global Consumer PC Marketing Specialist",
-      "company": "ASUS",
-      "location": "Taipei City, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/sa11773-global-consumer-pc-marketing-specialist-at-asus-4504201557",
-      "date": "",
-      "matchedKeywords": [
-        "marketing"
-      ],
-      "score": 3
-    },
-    {
-      "source": "LinkedIn",
-      "title": "(Senior) Marketing Manager",
-      "company": "PicCollage",
+      "title": "Marketing Manager, Taiwan",
+      "company": "SharkNinja APAC",
       "location": "Taipei, Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/senior-marketing-manager-at-piccollage-4506347168",
+      "url": "https://tw.linkedin.com/jobs/view/marketing-manager-taiwan-at-sharkninja-apac-4504267917",
       "date": "",
       "matchedKeywords": [
-        "marketing"
+        "marketing",
+        "taiwan"
       ],
-      "score": 3
+      "score": 7
     },
     {
       "source": "LinkedIn",
-      "title": "Sr. Marketing Specialist, Open Channel (1 year contract)",
-      "company": "Shiseido",
+      "title": "HPCBU Product Marketing Specialist",
+      "company": "BizLink Group",
       "location": "Taipei, Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/sr-marketing-specialist-open-channel-1-year-contract-at-shiseido-4504252135",
+      "url": "https://tw.linkedin.com/jobs/view/hpcbu-product-marketing-specialist-at-bizlink-group-4489530605",
       "date": "",
       "matchedKeywords": [
-        "marketing"
+        "marketing",
+        "product"
       ],
-      "score": 3
+      "score": 7
     },
     {
       "source": "LinkedIn",
-      "title": "Personal Workspace Solutions (PWS) Marketing Intern",
-      "company": "Logitech",
+      "title": "(Sr) Product Manager - Taiwan",
+      "company": "BeOne Medicines",
       "location": "Taipei, Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/personal-workspace-solutions-pws-marketing-intern-at-logitech-4497640558",
+      "url": "https://tw.linkedin.com/jobs/view/sr-product-manager-taiwan-at-beone-medicines-4472311040",
+      "date": "",
+      "matchedKeywords": [
+        "taiwan",
+        "product"
+      ],
+      "score": 7
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Associate Account Manager, Large Customer Sales (Mandarin, English)",
+      "company": "Google",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/associate-account-manager-large-customer-sales-mandarin-english-at-google-4489552906",
+      "date": "",
+      "matchedKeywords": [
+        "sales"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Regional Marketing Manager",
+      "company": "GigaDevice Semiconductor Inc.",
+      "location": "Hsinchu City, Taiwan, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/regional-marketing-manager-at-gigadevice-semiconductor-inc-4505245322",
       "date": "",
       "matchedKeywords": [
         "marketing"
@@ -74,57 +90,22 @@
     },
     {
       "source": "LinkedIn",
-      "title": "Marketing Operation Manager",
-      "company": "Cooler Master Talents",
-      "location": "Taipei City, Taiwan",
+      "title": "【安達產險】直效行銷部經理",
+      "company": "Chubb",
+      "location": "Taipei, Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/marketing-operation-manager-at-cooler-master-talents-4506312935",
-      "date": "",
-      "matchedKeywords": [
-        "marketing"
-      ],
-      "score": 3
-    },
-    {
-      "source": "LinkedIn",
-      "title": "電商副理",
-      "company": "Couture TRC Group",
-      "location": "Taipei City, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/%E9%9B%BB%E5%95%86%E5%89%AF%E7%90%86-at-couture-trc-group-4486016321",
+      "url": "https://tw.linkedin.com/jobs/view/%E3%80%90%E5%AE%89%E9%81%94%E7%94%A2%E9%9A%AA%E3%80%91%E7%9B%B4%E6%95%88%E8%A1%8C%E9%8A%B7%E9%83%A8%E7%B6%93%E7%90%86-at-chubb-4506337912",
       "date": "",
       "matchedKeywords": [],
       "score": 0
     },
     {
       "source": "LinkedIn",
-      "title": "Assoc Social Media Manager",
-      "company": "Novo Nordisk",
-      "location": "Taipei, Taipei City, Taiwan",
+      "title": "Automotive Business Development Manager",
+      "company": "TSMC",
+      "location": "Hsinchu City, Taiwan, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/assoc-social-media-manager-at-novo-nordisk-4495467743",
-      "date": "",
-      "matchedKeywords": [],
-      "score": 0
-    },
-    {
-      "source": "LinkedIn",
-      "title": "視覺設計師 Visual Designer（含三個月試用期考核）",
-      "company": "Tomofun | Furbo Pet Camera",
-      "location": "Taipei City, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/%E8%A6%96%E8%A6%BA%E8%A8%AD%E8%A8%88%E5%B8%AB-visual-designer%EF%BC%88%E5%90%AB%E4%B8%89%E5%80%8B%E6%9C%88%E8%A9%A6%E7%94%A8%E6%9C%9F%E8%80%83%E6%A0%B8%EF%BC%89-at-tomofun-furbo-pet-camera-4497626198",
-      "date": "",
-      "matchedKeywords": [],
-      "score": 0
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Graphic Designer & Social Media Coordinator",
-      "company": "Law Offices of Sabrina Li, P.C.",
-      "location": "Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/graphic-designer-social-media-coordinator-at-law-offices-of-sabrina-li-p-c-4506304503",
+      "url": "https://tw.linkedin.com/jobs/view/automotive-business-development-manager-at-tsmc-4498288698",
       "date": "",
       "matchedKeywords": [],
       "score": 0
