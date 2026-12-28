@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T06:51:01.252Z",
+  "generatedAt": "2026-12-28T07:43:01.695Z",
   "keyword": "E-commerce, Digital Marketing",
   "failures": [
     "Indeed",
@@ -8,122 +8,81 @@
   "jobs": [
     {
       "source": "LinkedIn",
-      "title": "Product Marketing Specialist",
-      "company": "Supermicro",
-      "location": "Bade District, Taoyuan City, Taiwan",
+      "title": "Senior Manager, SEO & Digital Discovery – Corporate Communications",
+      "company": "Coupang 酷澎",
+      "location": "Taipei–Keelung Metropolitan area",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/product-marketing-specialist-at-supermicro-4456496469",
+      "url": "https://tw.linkedin.com/jobs/view/senior-manager-seo-digital-discovery-%E2%80%93-corporate-communications-at-coupang-%E9%85%B7%E6%BE%8E-4505536719",
       "date": "",
       "matchedKeywords": [
-        "marketing",
-        "product",
-        "cro"
-      ],
-      "score": 10
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Product Marketing (YTG)",
-      "company": "Applied Materials Taiwan",
-      "location": "Tainan City, Tainan City, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/product-marketing-ytg-at-applied-materials-taiwan-4485518214",
-      "date": "",
-      "matchedKeywords": [
-        "marketing",
-        "taiwan",
-        "product"
-      ],
-      "score": 10
-    },
-    {
-      "source": "LinkedIn",
-      "title": "APAC Regional Digital Marketing Specialist",
-      "company": "ASUS",
-      "location": "Taipei City, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/apac-regional-digital-marketing-specialist-at-asus-4473146845",
-      "date": "",
-      "matchedKeywords": [
-        "marketing",
+        "seo",
         "digital"
       ],
       "score": 7
     },
     {
       "source": "LinkedIn",
-      "title": "Director, Digital Retail Partnership and Marketing",
-      "company": "The Orchard",
+      "title": "Creator & Affiliate Marketing Manager / 創作者暨聯盟行銷經理",
+      "company": "Coupang",
       "location": "Taipei, Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/director-digital-retail-partnership-and-marketing-at-the-orchard-4506647006",
+      "url": "https://tw.linkedin.com/jobs/view/creator-affiliate-marketing-manager-%E5%89%B5%E4%BD%9C%E8%80%85%E6%9A%A8%E8%81%AF%E7%9B%9F%E8%A1%8C%E9%8A%B7%E7%B6%93%E7%90%86-at-coupang-4459788054",
       "date": "",
       "matchedKeywords": [
         "marketing",
-        "digital"
+        "creator"
       ],
       "score": 7
     },
     {
       "source": "LinkedIn",
-      "title": "Account Manager/ Senior Manager - Sales, Taiwan Learning",
-      "company": "Wiley",
+      "title": "Growth Operations Manager",
+      "company": "Binance",
       "location": "Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/account-manager-senior-manager-sales-taiwan-learning-at-wiley-4495795713",
+      "url": "https://tw.linkedin.com/jobs/view/growth-operations-manager-at-binance-4505546825",
       "date": "",
       "matchedKeywords": [
-        "taiwan",
-        "sales"
-      ],
-      "score": 7
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Affiliate BD Manager (Taiwan)",
-      "company": "OKX",
-      "location": "Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/affiliate-bd-manager-taiwan-at-okx-4369546049",
-      "date": "",
-      "matchedKeywords": [
-        "taiwan"
-      ],
-      "score": 3
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Senior Marketing Specialist",
-      "company": "BizLink Group",
-      "location": "Taipei, Taipei City, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/senior-marketing-specialist-at-bizlink-group-4481319558",
-      "date": "",
-      "matchedKeywords": [
-        "marketing"
-      ],
-      "score": 3
-    },
-    {
-      "source": "LinkedIn",
-      "title": "Associate Manager/ Manager, Vertical Planning & Operations (Mobility)",
-      "company": "Klook",
-      "location": "Taipei City, Taiwan",
-      "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/associate-manager-manager-vertical-planning-operations-mobility-at-klook-4446583138",
-      "date": "",
-      "matchedKeywords": [
+        "growth",
         "operations"
       ],
-      "score": 3
+      "score": 7
     },
     {
       "source": "LinkedIn",
-      "title": "Marketing Advisor, Hematology",
-      "company": "Roche",
+      "title": "Product Marketing Manager",
+      "company": "Cooler Master",
+      "location": "Taipei–Keelung Metropolitan area",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/product-marketing-manager-at-cooler-master-4504745736",
+      "date": "",
+      "matchedKeywords": [
+        "marketing",
+        "product"
+      ],
+      "score": 7
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Manager, Business Solutions Engineering",
+      "company": "Yahoo Taiwan E-Commerce",
+      "location": "Neihu District, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/manager-business-solutions-engineering-at-yahoo-taiwan-e-commerce-4505546401",
+      "date": "",
+      "matchedKeywords": [
+        "e-commerce",
+        "taiwan"
+      ],
+      "score": 7
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Integrated Marketing Assistant Manager (Google)",
+      "company": "TutorABC",
       "location": "Taipei, Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/marketing-advisor-hematology-at-roche-4465079921",
+      "url": "https://tw.linkedin.com/jobs/view/integrated-marketing-assistant-manager-google-at-tutorabc-4494295751",
       "date": "",
       "matchedKeywords": [
         "marketing"
@@ -132,11 +91,50 @@
     },
     {
       "source": "LinkedIn",
-      "title": "Account Director",
-      "company": "The Hoffman Agency",
+      "title": "Senior Marketing Communication Executive",
+      "company": "Samsonite Group APAC & Middle East",
       "location": "Taipei, Taipei City, Taiwan",
       "desc": "",
-      "url": "https://tw.linkedin.com/jobs/view/account-director-at-the-hoffman-agency-4465630966",
+      "url": "https://tw.linkedin.com/jobs/view/senior-marketing-communication-executive-at-samsonite-group-apac-middle-east-4445045962",
+      "date": "",
+      "matchedKeywords": [
+        "marketing"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Social & Community Growth Lead",
+      "company": "Confidential",
+      "location": "Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/social-community-growth-lead-at-confidential-4506679458",
+      "date": "",
+      "matchedKeywords": [
+        "growth"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Product Manager",
+      "company": "ezTravel",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/product-manager-at-eztravel-4505547122",
+      "date": "",
+      "matchedKeywords": [
+        "product"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "EC Manager with Leadership",
+      "company": "Robert Walters",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/ec-manager-with-leadership-at-robert-walters-4506633705",
       "date": "",
       "matchedKeywords": [],
       "score": 0
