@@ -1,10 +1,145 @@
 {
-  "generatedAt": "2026-12-29T07:53:29.869Z",
+  "generatedAt": "2026-12-30T07:36:49.455Z",
   "keyword": "E-commerce, Digital Marketing",
   "failures": [
     "Indeed",
-    "104",
-    "LinkedIn"
+    "104"
   ],
-  "jobs": []
+  "jobs": [
+    {
+      "source": "LinkedIn",
+      "title": "Sales & Marketing Executive (Taiwan) 销售与市场营销專员",
+      "company": "Boostorder",
+      "location": "Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/sales-marketing-executive-taiwan-%E9%94%80%E5%94%AE%E4%B8%8E%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80%E5%B0%88%E5%91%98-at-boostorder-4505329846",
+      "date": "",
+      "matchedKeywords": [
+        "marketing",
+        "taiwan",
+        "sales"
+      ],
+      "score": 10
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Taiwan Marketing Manager",
+      "company": "Cricut",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/taiwan-marketing-manager-at-cricut-4408802387",
+      "date": "",
+      "matchedKeywords": [
+        "marketing",
+        "taiwan"
+      ],
+      "score": 7
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Binance Accelerator Program - TradFi Marketing Operations (Greater China)",
+      "company": "Binance",
+      "location": "Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/binance-accelerator-program-tradfi-marketing-operations-greater-china-at-binance-4505871311",
+      "date": "",
+      "matchedKeywords": [
+        "marketing",
+        "operations"
+      ],
+      "score": 7
+    },
+    {
+      "source": "LinkedIn",
+      "title": "B2B Content Marketing Specialist | Remote, Full-time, Part-Time",
+      "company": "NextGen Business Communication Training",
+      "location": "Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/b2b-content-marketing-specialist-remote-full-time-part-time-at-nextgen-business-communication-training-4505873278",
+      "date": "",
+      "matchedKeywords": [
+        "content",
+        "marketing"
+      ],
+      "score": 7
+    },
+    {
+      "source": "LinkedIn",
+      "title": "International Marketing Specialist (Nutraceuticals)",
+      "company": "Bora Pharmaceuticals",
+      "location": "Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/international-marketing-specialist-nutraceuticals-at-bora-pharmaceuticals-4507347471",
+      "date": "",
+      "matchedKeywords": [
+        "marketing"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Garena - Marketing Associate 二次元遊戲行銷專員",
+      "company": "Garena",
+      "location": "Taipei–Keelung Metropolitan area",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/garena-marketing-associate-%E4%BA%8C%E6%AC%A1%E5%85%83%E9%81%8A%E6%88%B2%E8%A1%8C%E9%8A%B7%E5%B0%88%E5%93%A1-at-garena-4506291298",
+      "date": "",
+      "matchedKeywords": [
+        "marketing"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "B2B Marketing Manager",
+      "company": "Speak",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/b2b-marketing-manager-at-speak-4497409967",
+      "date": "",
+      "matchedKeywords": [
+        "marketing"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "VP Marketing",
+      "company": "HSBC",
+      "location": "Taipei, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/vp-marketing-at-hsbc-4507349465",
+      "date": "",
+      "matchedKeywords": [
+        "marketing"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Influencer Marketing",
+      "company": "BLKSODA",
+      "location": "Taipei City, Taipei City, Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/influencer-marketing-at-blksoda-4499710124",
+      "date": "",
+      "matchedKeywords": [
+        "marketing"
+      ],
+      "score": 3
+    },
+    {
+      "source": "LinkedIn",
+      "title": "Mandarin/English Bilingual B2B Marketing Specialist (WeChat)",
+      "company": "BruntWork",
+      "location": "Taiwan",
+      "desc": "",
+      "url": "https://tw.linkedin.com/jobs/view/mandarin-english-bilingual-b2b-marketing-specialist-wechat-at-bruntwork-4505363094",
+      "date": "",
+      "matchedKeywords": [
+        "marketing"
+      ],
+      "score": 3
+    }
+  ]
 }
